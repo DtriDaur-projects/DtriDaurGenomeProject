@@ -1,0 +1,44 @@
+[submodule "DtriDaurPBAsm"]
+	path = DtriDaurPBAsm
+	url = git@github.com:DtriDaur-projects/DtriDaurPBAsm.git
+	branch = main
+[submodule "DtriDaurAsmSpotCheck"]
+	path = DtriDaurAsmSpotCheck
+	url = git@github.com:DtriDaur-projects/DtriDaurAsmSpotCheck.git
+	branch = main
+[submodule "DtriDaurAsmQC"]
+	path = DtriDaurAsmQC
+	url = git@github.com:DtriDaur-projects/DtriDaurAsmQC.git
+	branch = main
+[submodule "DtriDaurTransposons"]
+	path = DtriDaurTransposons
+	url = git@github.com:DtriDaur-projects/DtriDaurTransposons.git
+	branch = main
+[submodule "DtriDaurSatellite"]
+	path = DtriDaurSatellite
+	url = git@github.com:DtriDaur-projects/DtriDaurSatellite.git
+	branch = main
+[submodule "DtriDaurAnnotate"]
+	path = DtriDaurAnnotate
+	url = git@github.com:DtriDaur-projects/DtriDaurAnnotate.git
+	branch = main
+[submodule "DtriDaurHic"]
+	path = DtriDaurHic
+	url = git@github.com:DtriDaur-projects/DtriDaurHic.git
+	branch = main
+[submodule "DtriDaurInterspecificSVs"]
+	path = DtriDaurInterspecificSVs
+	url = git@github.com:DtriDaur-projects/DtriDaurInterspecificSVs.git
+	branch = main
+[submodule "DtriDaurLongReadVariation"]
+	path = DtriDaurLongReadVariation
+	url = git@github.com:DtriDaur-projects/DtriDaurLongReadVariation.git
+	branch = main
+[submodule "DtriDaurMicrobial"]
+	path = DtriDaurMicrobial
+	url = git@github.com:DtriDaur-projects/DtriDaurMicrobial.git
+	branch = main
+[submodule "DtriDaurReadQC"]
+	path = DtriDaurReadQC
+	url = git@github.com:DtriDaur-projects/DtriDaurReadQC.git
+	branch = main
